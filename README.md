@@ -1,188 +1,124 @@
-
-
 <div align="center">
 
-### **.NET Developer **
+# Malik Abu Hammad
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=28\&duration=4000\&pause=1000\&color=00FF00\&width=600\&lines=CRAFTING+SCALABLE+SYSTEMS;DESIGNING+CLEAN+ARCHITECTURE;BUILDING+THE+FUTURE+ONE+LINE+AT+A+TIME)](https://git.io/typing-svg)
+**.NET Backend Engineer** — Amman, Jordan
+
+*I make legacy systems fast and new systems last.*
+
+`C#` · `SQL` · `Clean Architecture` · `Angular`
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malik-abuhammad)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:malik.shaher16@gmail.com)
 
 </div>
 
----
+<br>
 
-##  **ABOUT ME**
+## About
 
->  **.NET Backend Developer** |  **Aspiring Full Stack Developer** |  **Problem Solver**
+I build and rescue backend systems on the .NET stack — the kind that handle real traffic, real money, and real deadlines. Most of my work lives in two worlds: **designing new platforms** with lean, clean architecture, and **untangling existing ones** — the stored procedure that takes 40 seconds, the API that returns 503 under load, the schema nobody dares to touch.
 
-I specialize in creating efficient and scalable solutions with .NET technologies, and who knows? I might even dive into full-stack development—I like doing a bit of everything. If you're looking for well-crafted code or handy tools, you've come to the right place.
+I care about code that reads like it was written by someone who will have to debug it at 2 AM. Because usually, that someone is me.
 
 ```csharp
-public sealed class MalikAbuhammad : ISoftwareEngineer
+public sealed class MalikAbuHammad : IBackendEngineer
 {
-    public IReadOnlyList<string> Specialties => 
-        new[] 
-        { 
-            ".NET Development", 
-            "ASP.NET MVC", 
-            "System Architecture", 
-            "Design Patterns", 
-            "ADO.NET & Data Access", 
-            "Stored Procedures", 
-            "Clean Architecture"
+    public string Approach =>
+        "Start minimal. Measure before optimizing. " +
+        "Architecture should earn its complexity.";
+
+    public IEnumerable<string> StrongestAt() =>
+        new[]
+        {
+            "Clean Architecture without the ceremony",
+            "SQL performance surgery (T-SQL & PostgreSQL)",
+            "Payment flows, concurrency & the outbox pattern",
+            "APIs that survive contact with production"
         };
 
-    public string CurrentFocus => 
-        "Engineering resilient backend systems through clean architecture and precision design.";
-
-    public string Philosophy => 
-        "Code must express logic as clearly as mathematics and flow as elegantly as art.";
-
-    public void DailyRoutine()
-    {
-        while (true)
-        {
-            ArchitectSystems();
-            ImplementPatterns();
-            WriteCleanCode();
-            OptimizeQueries();
-            RefactorRelentlessly();
-            Consume("Coffee"); // Essential 
-        }
-    }
-
-    private void ArchitectSystems() => DesignScalableSystems();
-    private void ImplementPatterns() => ApplySOLIDPrinciples();
-    private void OptimizeQueries() => TuneDataAccessLayer();
-    private void RefactorRelentlessly() => PolishEveryLine();
-    private void Consume(string fuel) => Console.WriteLine($"Fueled by {fuel}");
+    public void EveryDay() { Design(); Ship(); Refactor(); Coffee(); }
 }
-
 ```
 
----
+<br>
 
-##  **TECHNOLOGY ARSENAL**
+## Now
 
-###  **Core Languages**
+- 💳 **Building** a payments portal — HyperPay checkout + automated course enrollment, Angular front, .NET back, outbox-driven fulfillment
+- 🏫 **Optimizing** large-scale school management platforms — query plans, approval workflows, API layers serving thousands of daily users
+- 🏨 **Designing** a B2B hotel booking engine — supplier abstraction, wallet concurrency with row-level locking, markup pipelines
+- 📐 **Growing toward** technical leadership — architecture reviews, splitting work across teams, mentoring
+
+<br>
+
+## Stack
+
+| | |
+|:--|:--|
+| **Languages** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=sharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/T--SQL%20%2F%20PL%2FpgSQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Backend** | ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-6C3483?style=flat-square&logo=dotnet&logoColor=white) ![SignalR](https://img.shields.io/badge/SignalR-2C7EBB?style=flat-square&logo=dotnet&logoColor=white) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) |
+| **Databases** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
+| **Tooling** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![IIS](https://img.shields.io/badge/IIS-5E5E5E?style=flat-square&logo=windows&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white) |
+
+<details>
+<summary><b>Architecture toolkit</b> — patterns I actually use in production</summary>
+<br>
+
+| Pattern | Where it earns its keep |
+|:--|:--|
+| **Clean Architecture** | Lean three-project structure (Api / Core / Infrastructure) — no ceremonial layers |
+| **Outbox pattern** | Reliable side effects after payment: enroll, notify, retry — without a message broker when the DB can do the job |
+| **Repository + DI** | Testable data access, swappable suppliers behind one interface |
+| **Row-level locking** | `SELECT ... FOR UPDATE` for wallet balances — TOCTOU races don't get a second chance |
+| **CQRS (pragmatic)** | Only where read and write models genuinely diverge |
+| **SOLID** | As a code-review lens, not a religion |
+
+</details>
+
+<br>
+
+## Field notes
+
+Things I've shipped or fixed that I'm quietly proud of:
+
+- 🔧 Took a stored procedure from a **274,000-row cardinality misestimate** (nested-loop fan-out, correlated subqueries firing 100K+ times) down to milliseconds with `OUTER APPLY` and indexed temp tables
+- 🧵 Eliminated a wallet double-spend race condition with PostgreSQL row-level locking in EF Core
+- 📦 Migrated 5,400+ records across databases in one set-based `MERGE ... OUTPUT` pass — no cursors were harmed
+- 📄 Wrote API documentation that an external vendor integrated against without a single clarification call
+
+<br>
+
+## GitHub
 
 <div align="center">
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=c-sharp\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=malikabuhammad&show_icons=true&hide_border=true&hide_title=true&theme=default&include_all_commits=true" alt="GitHub stats" height="160">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malikabuhammad&layout=compact&hide_border=true&theme=default&langs_count=6" alt="Top languages" height="160">
 
 </div>
 
----
+<br>
 
-###  **Frameworks & Platforms**
-
-<div align="center">
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-FFFFFF?style=for-the-badge\&logo=dotnet\&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-
-</div>
-
----
-
-###  **Database Systems**
+## Connect
 
 <div align="center">
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)
+**Open to** — architecture discussions · backend collaborations · hard performance problems
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-malik--abuhammad-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malik-abuhammad)
+[![Email](https://img.shields.io/badge/Email-malik.shaher16%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:malik.shaher16@gmail.com)
 
----
+<br>
 
-###  **Tools & Development**
+*على قَدْرِ أهلِ العزمِ تأتي العزائمُ*
 
-<div align="center">
+<sub>"Resolve arrives in the measure of those who resolve." — Al-Mutanabbi</sub>
 
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge\&logo=visualstudio\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-
-</div>
-
----
-
-###  **ARCHITECTURE & DESIGN**
-
-####  Core Patterns & Principles
-
-<div align="center">
-
-![MVC](https://img.shields.io/badge/MVC-5C2D91?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![CQRS](https://img.shields.io/badge/CQRS-0078D7?style=for-the-badge\&logo=microsoft\&logoColor=white)
-
-</div>
-
-####  API & Data Patterns
-
-<div align="center">
-
-![RESTful API](https://img.shields.io/badge/RESTful_API-0081CB?style=for-the-badge\&logo=swagger\&logoColor=white)
-![Repository Pattern](https://img.shields.io/badge/Repository_Pattern-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Dependency Injection](https://img.shields.io/badge/Dependency_Injection-68217A?style=for-the-badge\&logo=dotnet\&logoColor=white)
-
-</div>
-
-####  Design Principles
-
-<div align="center">
-
-![SOLID Principles](https://img.shields.io/badge/SOLID_Principles-000000?style=for-the-badge\&logo=codeforces\&logoColor=white)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-444444?style=for-the-badge\&logo=codeproject\&logoColor=white)
-
-</div>
-
----
-
-##  **CURRENT MISSIONS**
-
-*  Building: Enhancing backend systems and APIs with .NET
-*  Learning: System Architecture, Cloud Technologies, Design Patterns
-*  Mastering: Clean Code principles and scalable system design
-*  Collaborating: Open to exciting development projects
-*  Exploring: Full-stack development possibilities
-
----
-
-##  **QUICK FACTS**
-
-*  Currently: Working on enhancing backend systems and APIs
-*  Learning: System architecture, Cloud Technologies, Design Patterns
-*  Open to: Collaborating on exciting development projects
-*  Ask me about: .NET, C#, or backend architecture
-*  Fun fact: You look good today, my friend! 😄
-
----
-
-##  **CONNECT WITH ME**
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/malik-abuhammad)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:malik.shaher16@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com)
-
-</div>
-
----
-
-<div align="center">
-
-*"Clean code always looks like it was written by someone who cares." — Michael Feathers*
+<br>
+<sub>P.S. You look good today, my friend. 😄</sub>
 
 </div>
