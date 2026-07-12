@@ -21,8 +21,6 @@
 
 I build and rescue backend systems on the .NET stack — the kind that handle real traffic, real money, and real deadlines. Most of my work lives in two worlds: **designing new platforms** with lean, clean architecture, and **untangling existing ones** — the stored procedure that takes 40 seconds, the API that returns 503 under load, the schema nobody dares to touch.
 
-I care about code that reads like it was written by someone who will have to debug it at 2 AM. Because usually, that someone is me.
-
 ```csharp
 public sealed class MalikAbuHammad : IBackendEngineer
 {
@@ -45,12 +43,11 @@ public sealed class MalikAbuHammad : IBackendEngineer
 
 <br>
 
-## Now
+## Current focus
 
-- 💳 **Building** a payments portal — HyperPay checkout + automated course enrollment, Angular front, .NET back, outbox-driven fulfillment
-- 🏫 **Optimizing** large-scale school management platforms — query plans, approval workflows, API layers serving thousands of daily users
-- 🏨 **Designing** a B2B hotel booking engine — supplier abstraction, wallet concurrency with row-level locking, markup pipelines
-- 📐 **Growing toward** technical leadership — architecture reviews, splitting work across teams, mentoring
+Building payment and platform systems end to end — .NET backends, Angular frontends, and the SQL underneath. Alongside that, deep performance work on large production databases: query tuning, execution plans, and the occasional rescue mission.
+
+Longer term: technical leadership — architecture, design reviews, and helping teams ship well.
 
 <br>
 
@@ -64,31 +61,13 @@ public sealed class MalikAbuHammad : IBackendEngineer
 | **Databases** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
 | **Tooling** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![IIS](https://img.shields.io/badge/IIS-5E5E5E?style=flat-square&logo=windows&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white) |
 
-<details>
-<summary><b>Architecture toolkit</b> — patterns I actually use in production</summary>
-<br>
+## How I work
 
-| Pattern | Where it earns its keep |
-|:--|:--|
-| **Clean Architecture** | Lean three-project structure (Api / Core / Infrastructure) — no ceremonial layers |
-| **Outbox pattern** | Reliable side effects after payment: enroll, notify, retry — without a message broker when the DB can do the job |
-| **Repository + DI** | Testable data access, swappable suppliers behind one interface |
-| **Row-level locking** | `SELECT ... FOR UPDATE` for wallet balances — TOCTOU races don't get a second chance |
-| **CQRS (pragmatic)** | Only where read and write models genuinely diverge |
-| **SOLID** | As a code-review lens, not a religion |
+**Start minimal.** Architecture should earn its complexity — three clean projects beat seven ceremonial layers.
 
-</details>
+**Measure first.** Performance opinions are cheap; execution plans are not.
 
-<br>
-
-## Field notes
-
-Things I've shipped or fixed that I'm quietly proud of:
-
-- 🔧 Took a stored procedure from a **274,000-row cardinality misestimate** (nested-loop fan-out, correlated subqueries firing 100K+ times) down to milliseconds with `OUTER APPLY` and indexed temp tables
-- 🧵 Eliminated a wallet double-spend race condition with PostgreSQL row-level locking in EF Core
-- 📦 Migrated 5,400+ records across databases in one set-based `MERGE ... OUTPUT` pass — no cursors were harmed
-- 📄 Wrote API documentation that an external vendor integrated against without a single clarification call
+**Write for the reader.** Code should read like it was written by someone who will debug it at 2 AM. Usually, that someone is me.
 
 <br>
 
