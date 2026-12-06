@@ -89,14 +89,7 @@ Systems I've designed, built, or operate in production:
 
 <br>
 
-## GitHub
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=malikabuhammad&show_icons=true&hide_border=true&hide_title=true&theme=default&include_all_commits=true" alt="GitHub stats" height="160">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malikabuhammad&layout=compact&hide_border=true&theme=default&langs_count=6" alt="Top languages" height="160">
-
-</div>
 
 <br>
 
